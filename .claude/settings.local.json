@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(grill-me)",
+      "Skill(grill-me:*)",
+      "Skill(to-prd)",
+      "Skill(to-prd:*)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" auth status 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" issue create --repo hezhenghz/planeswalker --title \"PRD：鹏洛客信息站（Planeswalker Encyclopedia）\" --body \"$\\(Get-Content 'f:\\\\xiake2\\\\Docs\\\\工具目录\\\\planeswalker\\\\PRD.md' -Raw | Select-Object -Skip 1\\)\" 2>&1)",
+      "PowerShell(& \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" issue create --repo hezhenghz/planeswalker --title \"PRD���������Ϣվ��Planeswalker Encyclopedia��\" --body-file \"f:\\\\xiake2\\\\Docs\\\\����Ŀ¼\\\\planeswalker\\\\PRD.md\" 2>&1)"
+    ]
+  }
+}
