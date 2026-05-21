@@ -1,14 +1,46 @@
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { Separator } from "@/components/ui/separator";
-import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import ColorDot from "@/components/color-dot";
 import CardList from "@/components/card-list";
+import MarkdownContent from "@/components/markdown-content";
+import PlaneswalkerSidebar from "@/components/planeswalker-sidebar";
 
-const COLOR_LABELS: Record<string, string> = {
-  W: "白", U: "蓝", B: "黑", R: "红", G: "绿", C: "无色",
-};
+const getCachedPlaneswalker = unstable_cache(
+  async (slug: string) =>
+    prisma.planeswalker.findUnique({
+      where: { slug, published: true },
+      include: {
+        story: { include: { sources: true } },
+        timeline: { orderBy: { sortOrder: "asc" } },
+        cards: { orderBy: [{ releasedAt: "asc" }, { nameEn: "asc" }] },
+      },
+    }),
+  ["pw"],
+  { revalidate: 3600, tags: ["planeswalker"] }
+);
+
+const getCachedAllPws = unstable_cache(
+  async () =>
+    prisma.planeswalker.findMany({
+      where: { published: true },
+      select: { nameZh: true, slug: true },
+      orderBy: { nameZh: "asc" },
+    }),
+  ["pws-list"],
+  { revalidate: 3600, tags: ["planeswalker"] }
+);
+
+export async function generateStaticParams() {
+  const pws = await prisma.planeswalker.findMany({
+    where: { published: true },
+    select: { slug: true },
+  });
+  return pws.map((pw) => ({ slug: pw.slug }));
+}
 
 export default async function PlaneswalkerPage({
   params,
@@ -17,19 +49,17 @@ export default async function PlaneswalkerPage({
 }) {
   const { slug } = await params;
 
-  const pw = await prisma.planeswalker.findUnique({
-    where: { slug, published: true },
-    include: {
-      story: { include: { sources: true } },
-      timeline: { orderBy: { sortOrder: "asc" } },
-      cards: { orderBy: { nameEn: "asc" } },
-    },
-  });
+  const [pw, allPws] = await Promise.all([
+    getCachedPlaneswalker(slug),
+    getCachedAllPws(),
+  ]);
 
   if (!pw) notFound();
 
   return (
-    <main className="container mx-auto px-4 py-8 max-w-5xl">
+    <div className="flex min-h-screen">
+      <PlaneswalkerSidebar currentSlug={slug} allPws={allPws} />
+      <main className="flex-1 min-w-0 px-6 py-8">
       {/* 头部：图片 + 基础信息 */}
       <div className="flex flex-col sm:flex-row gap-6 mb-8">
         <div className="w-full sm:w-48 shrink-0">
@@ -46,33 +76,13 @@ export default async function PlaneswalkerPage({
         <div className="flex-1">
           <h1 className="text-3xl font-bold">{pw.nameZh}</h1>
           <p className="text-lg text-muted-foreground mt-1">{pw.nameEn}</p>
-          <div className="flex flex-wrap gap-1 mt-3">
+          <div className="flex gap-1.5 mt-3">
             {pw.colors.map((c) => (
-              <Badge key={c} variant="outline">
-                {COLOR_LABELS[c] ?? c}
-              </Badge>
+              <ColorDot key={c} color={c} size="md" />
             ))}
           </div>
           <Separator className="my-4" />
           <dl className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
-            {pw.gender && (
-              <>
-                <dt className="text-muted-foreground">性别</dt>
-                <dd>{pw.gender}</dd>
-              </>
-            )}
-            {pw.homePlane && (
-              <>
-                <dt className="text-muted-foreground">家乡位面</dt>
-                <dd>{pw.homePlane}</dd>
-              </>
-            )}
-            {pw.abilities && (
-              <>
-                <dt className="text-muted-foreground">能力特点</dt>
-                <dd>{pw.abilities}</dd>
-              </>
-            )}
             <dt className="text-muted-foreground">卡牌数量</dt>
             <dd>{pw.cards.length} 张</dd>
           </dl>
@@ -89,11 +99,8 @@ export default async function PlaneswalkerPage({
 
         <TabsContent value="story" className="mt-6">
           {pw.story ? (
-            <div>
-              <article
-                className="prose prose-neutral max-w-none"
-                dangerouslySetInnerHTML={{ __html: pw.story.content }}
-              />
+            <div className="max-w-3xl">
+              <MarkdownContent content={pw.story.content} />
               {pw.story.sources.length > 0 && (
                 <div className="mt-8">
                   <h3 className="text-sm font-semibold text-muted-foreground mb-2">
@@ -123,7 +130,7 @@ export default async function PlaneswalkerPage({
 
         <TabsContent value="timeline" className="mt-6">
           {pw.timeline.length > 0 ? (
-            <ol className="relative border-l border-border ml-3 space-y-6">
+            <ol className="relative border-l border-border ml-3 space-y-6 max-w-2xl">
               {pw.timeline.map((entry) => (
                 <li key={entry.id} className="ml-6">
                   <span className="absolute -left-2 flex h-4 w-4 items-center justify-center rounded-full bg-foreground" />
@@ -142,5 +149,6 @@ export default async function PlaneswalkerPage({
         </TabsContent>
       </Tabs>
     </main>
+    </div>
   );
 }

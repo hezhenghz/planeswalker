@@ -3,16 +3,9 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Badge } from "@/components/ui/badge";
+import ColorDot, { colorHex, colorLabel } from "@/components/color-dot";
 
-const COLOR_LABELS: Record<string, { label: string; bg: string }> = {
-  W: { label: "白", bg: "bg-yellow-50 text-yellow-800 border-yellow-200" },
-  U: { label: "蓝", bg: "bg-blue-100 text-blue-800 border-blue-200" },
-  B: { label: "黑", bg: "bg-gray-800 text-gray-100 border-gray-600" },
-  R: { label: "红", bg: "bg-red-100 text-red-800 border-red-200" },
-  G: { label: "绿", bg: "bg-green-100 text-green-800 border-green-200" },
-  C: { label: "无色", bg: "bg-gray-100 text-gray-600 border-gray-300" },
-};
+const ALL_COLORS = ["W", "U", "B", "R", "G", "C"];
 
 const SORT_OPTIONS = [
   { value: "nameZh", label: "中文名" },
@@ -56,21 +49,23 @@ export default function PlaneswalkerGrid({
       <div className="flex flex-wrap items-center gap-4 mb-6">
         <div className="flex items-center gap-2">
           <span className="text-sm text-muted-foreground">颜色：</span>
-          {Object.entries(COLOR_LABELS).map(([key, { label, bg }]) => (
+          {ALL_COLORS.map((key) => (
             <button
               key={key}
               onClick={() => toggleColor(key)}
-              className={`px-3 py-1 rounded-full text-xs border font-medium transition-opacity ${bg} ${
-                selectedColors.includes(key) ? "opacity-100 ring-2 ring-offset-1 ring-current" : "opacity-60 hover:opacity-90"
+              title={colorLabel(key)}
+              className={`w-5 h-5 rounded-full transition-all ${
+                selectedColors.includes(key)
+                  ? "ring-2 ring-offset-2 ring-foreground scale-110"
+                  : "opacity-50 hover:opacity-90"
               }`}
-            >
-              {label}
-            </button>
+              style={{ backgroundColor: colorHex(key) }}
+            />
           ))}
           {selectedColors.length > 0 && (
             <button
               onClick={() => setSelectedColors([])}
-              className="text-xs text-muted-foreground underline"
+              className="text-xs text-muted-foreground underline ml-1"
             >
               清除
             </button>
@@ -127,15 +122,9 @@ export default function PlaneswalkerGrid({
                 <p className="text-xs text-muted-foreground mt-0.5 leading-tight">
                   {pw.nameEn}
                 </p>
-                <div className="flex flex-wrap gap-0.5 mt-1">
+                <div className="flex gap-1 mt-1.5">
                   {pw.colors.map((c) => (
-                    <Badge
-                      key={c}
-                      variant="outline"
-                      className={`text-[10px] px-1 py-0 ${COLOR_LABELS[c]?.bg ?? ""}`}
-                    >
-                      {COLOR_LABELS[c]?.label ?? c}
-                    </Badge>
+                    <ColorDot key={c} color={c} size="sm" />
                   ))}
                 </div>
               </div>

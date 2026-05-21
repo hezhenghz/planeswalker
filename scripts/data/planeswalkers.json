@@ -1,0 +1,412 @@
+[
+  {
+    "nameEn": "Ajani Goldmane",
+    "nameZh": "金鬃阿耶尼",
+    "subtypeEn": "Ajani"
+  },
+  {
+    "nameEn": "Aminatou, the Fateshifter",
+    "nameZh": "矫命师阿米娜图",
+    "subtypeEn": "Aminatou"
+  },
+  {
+    "nameEn": "Angrath, the Flame-Chained",
+    "nameZh": "炎锁安戈斯",
+    "subtypeEn": "Angrath"
+  },
+  {
+    "nameEn": "Arlinn Kord",
+    "nameZh": "雅琳珂德",
+    "subtypeEn": "Arlinn"
+  },
+  {
+    "nameEn": "Ashiok, Nightmare Weaver",
+    "nameZh": "织魇师安梭苛",
+    "subtypeEn": "Ashiok"
+  },
+  {
+    "nameEn": "B.O.B. (Bevy of Beebles)",
+    "nameZh": "",
+    "subtypeEn": "B.O.B."
+  },
+  {
+    "nameEn": "Grand Master of Flowers",
+    "nameZh": "百花宗师",
+    "subtypeEn": "Bahamut"
+  },
+  {
+    "nameEn": "Basri Ket",
+    "nameZh": "巴席利柯特",
+    "subtypeEn": "Basri"
+  },
+  {
+    "nameEn": "Nicol Bolas, Planeswalker",
+    "nameZh": "鹏洛客尼可波拉斯",
+    "subtypeEn": "Bolas"
+  },
+  {
+    "nameEn": "Calix, Destiny's Hand",
+    "nameZh": "命运之手凯利斯",
+    "subtypeEn": "Calix"
+  },
+  {
+    "nameEn": "Chandra Nalaar",
+    "nameZh": "茜卓纳拉",
+    "subtypeEn": "Chandra"
+  },
+  {
+    "nameEn": "Comet, Stellar Pup",
+    "nameZh": "",
+    "subtypeEn": "Comet"
+  },
+  {
+    "nameEn": "Dack Fayden",
+    "nameZh": "戴克费登",
+    "subtypeEn": "Dack"
+  },
+  {
+    "nameEn": "Dakkon, Shadow Slayer",
+    "nameZh": "黯影克星达肯",
+    "subtypeEn": "Dakkon"
+  },
+  {
+    "nameEn": "Daretti, Scrap Savant",
+    "nameZh": "拆解学究达雷迪",
+    "subtypeEn": "Daretti"
+  },
+  {
+    "nameEn": "Davriel, Rogue Shadowmage",
+    "nameZh": "离群影法师达夫黎",
+    "subtypeEn": "Davriel"
+  },
+  {
+    "nameEn": "Professor Dellian Fel",
+    "nameZh": "",
+    "subtypeEn": "Dellian"
+  },
+  {
+    "nameEn": "Geyadrone Dihada",
+    "nameZh": "盖雅朵妮迪哈达",
+    "subtypeEn": "Dihada"
+  },
+  {
+    "nameEn": "Domri Rade",
+    "nameZh": "多密雷德",
+    "subtypeEn": "Domri"
+  },
+  {
+    "nameEn": "Dovin Baan",
+    "nameZh": "多温班恩",
+    "subtypeEn": "Dovin"
+  },
+  {
+    "nameEn": "Ellywick Tumblestrum",
+    "nameZh": "艾利薇鼓琴",
+    "subtypeEn": "Ellywick"
+  },
+  {
+    "nameEn": "Elminster",
+    "nameZh": "伊尔明斯特",
+    "subtypeEn": "Elminster"
+  },
+  {
+    "nameEn": "Elspeth Tirel",
+    "nameZh": "艾紫培提瑞",
+    "subtypeEn": "Elspeth"
+  },
+  {
+    "nameEn": "The Aetherspark",
+    "nameZh": "",
+    "subtypeEn": "Equipment"
+  },
+  {
+    "nameEn": "Estrid, the Masked",
+    "nameZh": "",
+    "subtypeEn": "Estrid"
+  },
+  {
+    "nameEn": "Freyalise, Llanowar's Fury",
+    "nameZh": "罗堰之怒妃雅丽兹",
+    "subtypeEn": "Freyalise"
+  },
+  {
+    "nameEn": "Garruk Wildspeaker",
+    "nameZh": "召兽使贾路",
+    "subtypeEn": "Garruk"
+  },
+  {
+    "nameEn": "Gideon Jura",
+    "nameZh": "基定尤拉",
+    "subtypeEn": "Gideon"
+  },
+  {
+    "nameEn": "Grist, the Hunger Tide",
+    "nameZh": "饥潮格蕊斯",
+    "subtypeEn": "Grist"
+  },
+  {
+    "nameEn": "Commodore Guff",
+    "nameZh": "",
+    "subtypeEn": "Guff"
+  },
+  {
+    "nameEn": "Huatli, Warrior Poet",
+    "nameZh": "战士诗人华特莉",
+    "subtypeEn": "Huatli"
+  },
+  {
+    "nameEn": "Jace Beleren",
+    "nameZh": "杰斯贝连",
+    "subtypeEn": "Jace"
+  },
+  {
+    "nameEn": "Jared Carthalion",
+    "nameZh": "贾瑞卡萨隆",
+    "subtypeEn": "Jared"
+  },
+  {
+    "nameEn": "Jaya Ballard",
+    "nameZh": "雅亚巴拉德",
+    "subtypeEn": "Jaya"
+  },
+  {
+    "nameEn": "Jeska, Thrice Reborn",
+    "nameZh": "三生轮回洁丝卡",
+    "subtypeEn": "Jeska"
+  },
+  {
+    "nameEn": "Kaito Shizuki",
+    "nameZh": "漆月魁渡",
+    "subtypeEn": "Kaito"
+  },
+  {
+    "nameEn": "Karn Liberated",
+    "nameZh": "重获自由的卡恩",
+    "subtypeEn": "Karn"
+  },
+  {
+    "nameEn": "Kasmina, Enigmatic Mentor",
+    "nameZh": "莫测导师克蜜娜",
+    "subtypeEn": "Kasmina"
+  },
+  {
+    "nameEn": "Kaya the Inexorable",
+    "nameZh": "无踪卡娅",
+    "subtypeEn": "Kaya"
+  },
+  {
+    "nameEn": "Kiora, the Crashing Wave",
+    "nameZh": "破浪奇奥拉",
+    "subtypeEn": "Kiora"
+  },
+  {
+    "nameEn": "Koth of the Hammer",
+    "nameZh": "锤族的寇斯",
+    "subtypeEn": "Koth"
+  },
+  {
+    "nameEn": "Liliana Vess",
+    "nameZh": "莉莲娜维斯",
+    "subtypeEn": "Liliana"
+  },
+  {
+    "nameEn": "Lolth, Spider Queen",
+    "nameZh": "蜘蛛神后罗丝",
+    "subtypeEn": "Lolth"
+  },
+  {
+    "nameEn": "Lukka, Coppercoat Outcast",
+    "nameZh": "紫铜军黜人卢卡",
+    "subtypeEn": "Lukka"
+  },
+  {
+    "nameEn": "Minsc & Boo, Timeless Heroes",
+    "nameZh": "历时英雄明斯克与布布",
+    "subtypeEn": "Minsc"
+  },
+  {
+    "nameEn": "Mordenkainen",
+    "nameZh": "魔邓肯",
+    "subtypeEn": "Mordenkainen"
+  },
+  {
+    "nameEn": "Nahiri, the Lithomancer",
+    "nameZh": "砾岩术士娜希丽",
+    "subtypeEn": "Nahiri"
+  },
+  {
+    "nameEn": "Narset Transcendent",
+    "nameZh": "入圣娜尔施",
+    "subtypeEn": "Narset"
+  },
+  {
+    "nameEn": "Niko Aris",
+    "nameZh": "尼科阿理斯",
+    "subtypeEn": "Niko"
+  },
+  {
+    "nameEn": "Nissa Revane",
+    "nameZh": "妮莎瑞文",
+    "subtypeEn": "Nissa"
+  },
+  {
+    "nameEn": "Ob Nixilis of the Black Oath",
+    "nameZh": "黯约者欧尼希兹",
+    "subtypeEn": "Nixilis"
+  },
+  {
+    "nameEn": "Oko, Thief of Crowns",
+    "nameZh": "窃冠瓯柯",
+    "subtypeEn": "Oko"
+  },
+  {
+    "nameEn": "Quintorius Kand",
+    "nameZh": "昆托力康德",
+    "subtypeEn": "Quintorius"
+  },
+  {
+    "nameEn": "Ral Zarek",
+    "nameZh": "拉尔查雷克",
+    "subtypeEn": "Ral"
+  },
+  {
+    "nameEn": "Rowan Kenrith",
+    "nameZh": "萝婉肯理斯",
+    "subtypeEn": "Rowan"
+  },
+  {
+    "nameEn": "Saheeli Rai",
+    "nameZh": "莎希莉莱伊",
+    "subtypeEn": "Saheeli"
+  },
+  {
+    "nameEn": "Samut, the Tested",
+    "nameZh": "受炼撒姆特",
+    "subtypeEn": "Samut"
+  },
+  {
+    "nameEn": "Sarkhan Vol",
+    "nameZh": "萨坎沃",
+    "subtypeEn": "Sarkhan"
+  },
+  {
+    "nameEn": "Serra the Benevolent",
+    "nameZh": "善心撒拉",
+    "subtypeEn": "Serra"
+  },
+  {
+    "nameEn": "Sivitri, Dragon Master",
+    "nameZh": "御龙大师希维缇",
+    "subtypeEn": "Sivitri"
+  },
+  {
+    "nameEn": "Sorin Markov",
+    "nameZh": "索霖马可夫",
+    "subtypeEn": "Sorin"
+  },
+  {
+    "nameEn": "Tevesh Szat, Doom of Fools",
+    "nameZh": "愚者末日泰维司刹特",
+    "subtypeEn": "Szat"
+  },
+  {
+    "nameEn": "Tamiyo, the Moon Sage",
+    "nameZh": "月智者多美代",
+    "subtypeEn": "Tamiyo"
+  },
+  {
+    "nameEn": "Tasha, the Witch Queen",
+    "nameZh": "巫后塔莎",
+    "subtypeEn": "Tasha"
+  },
+  {
+    "nameEn": "Teferi Akosa of Zhalfir",
+    "nameZh": "赛费尔的泰菲力亚柯撒",
+    "subtypeEn": "Teferi"
+  },
+  {
+    "nameEn": "Teyo, the Shieldmage",
+    "nameZh": "盾法师泰佑",
+    "subtypeEn": "Teyo"
+  },
+  {
+    "nameEn": "Tezzeret the Seeker",
+    "nameZh": "致知者泰兹瑞",
+    "subtypeEn": "Tezzeret"
+  },
+  {
+    "nameEn": "Tibalt, the Fiend-Blooded",
+    "nameZh": "魔血提勃",
+    "subtypeEn": "Tibalt"
+  },
+  {
+    "nameEn": "Tyvar Kell",
+    "nameZh": "泰瓦科尔",
+    "subtypeEn": "Tyvar"
+  },
+  {
+    "nameEn": "Ugin, the Spirit Dragon",
+    "nameZh": "灵龙乌金",
+    "subtypeEn": "Ugin"
+  },
+  {
+    "nameEn": "Urza, Academy Headmaster",
+    "nameZh": "",
+    "subtypeEn": "Urza"
+  },
+  {
+    "nameEn": "Venser, the Sojourner",
+    "nameZh": "旅居师凡瑟",
+    "subtypeEn": "Venser"
+  },
+  {
+    "nameEn": "Vivien Reid",
+    "nameZh": "薇薇安瑞德",
+    "subtypeEn": "Vivien"
+  },
+  {
+    "nameEn": "Vraska the Unseen",
+    "nameZh": "隐密客瓦丝卡",
+    "subtypeEn": "Vraska"
+  },
+  {
+    "nameEn": "Vronos, Masked Inquisitor",
+    "nameZh": "",
+    "subtypeEn": "Vronos"
+  },
+  {
+    "nameEn": "Will Kenrith",
+    "nameZh": "威尔肯理斯",
+    "subtypeEn": "Will"
+  },
+  {
+    "nameEn": "Lord Windgrace",
+    "nameZh": "",
+    "subtypeEn": "Windgrace"
+  },
+  {
+    "nameEn": "Wrenn and Six",
+    "nameZh": "芮恩与六树妖",
+    "subtypeEn": "Wrenn"
+  },
+  {
+    "nameEn": "Xenagos, the Reveler",
+    "nameZh": "贪欢者谢纳戈斯",
+    "subtypeEn": "Xenagos"
+  },
+  {
+    "nameEn": "Jiang Yanggu",
+    "nameZh": "姜旸谷",
+    "subtypeEn": "Yanggu"
+  },
+  {
+    "nameEn": "Mu Yanling",
+    "nameZh": "沐燕灵",
+    "subtypeEn": "Yanling"
+  },
+  {
+    "nameEn": "Zariel, Archduke of Avernus",
+    "nameZh": "禽绝地狱大公扎瑞尔",
+    "subtypeEn": "Zariel"
+  }
+]

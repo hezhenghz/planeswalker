@@ -3,7 +3,10 @@ import { auth } from "@/auth";
 import Anthropic from "@anthropic-ai/sdk";
 import { tavily } from "@tavily/core";
 
-const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+const anthropic = new Anthropic({
+  apiKey: process.env.ANTHROPIC_API_KEY,
+  baseURL: process.env.ANTHROPIC_BASE_URL,
+});
 const tvly = tavily({ apiKey: process.env.TAVILY_API_KEY });
 
 export async function POST(req: NextRequest) {
@@ -46,7 +49,7 @@ ${sourcesText}
 请直接输出 Markdown 正文，不要有额外说明。`;
 
   const message = await anthropic.messages.create({
-    model: "claude-sonnet-4-6",
+    model: process.env.ANTHROPIC_MODEL ?? "claude-sonnet-4-6",
     max_tokens: 2048,
     messages: [{ role: "user", content: prompt }],
   });

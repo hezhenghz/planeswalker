@@ -35,6 +35,10 @@ model Card {
   setName        String?
   setCode        String?
   manaCost       String?
+  typeLine       String?
+  category       String?
+  releasedAt     String?
+  promo          Boolean @default(false)
   planeswalkerEn String
 
   planeswalker Planeswalker  @relation(fields: [planeswalkerEn], references: [nameEn])
